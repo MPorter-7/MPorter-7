@@ -7,7 +7,7 @@ I sell developer security tools via my own store – Chosen Tech.
 
 Platforms
 Project	What it does	Link
-ThreatShield Alpha	AI-driven platform for detecting cyber threats and analyzing user behavior	threatshieldalpha.com
+ThreatShield Alpha	AI-driven platform for detecting cyber threats and analyzing user behavior	threatshieldalpha.net
 EchoTrace	Personal privacy-based workspace for reconstruction of personal digital timeline, searching and exporting your information	echo-trace.com · repo
 HarborLight	Grief and trauma healing portal providing healing guides, personal journal and setting up boundaries	healing-portal.vercel.app
 Anchor Path Life	An online community of people grieving, dealing with anxiety, divorce, recovering from trauma or caring for another	anchor-path.life
